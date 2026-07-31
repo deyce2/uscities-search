@@ -1,0 +1,59 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+h3 {
+    margin-top: 0;
+}
+
+#search-input {
+    padding: 6px;
+    width: 450px;
+}
+
+#search-button {
+    padding: 6px 12px;
+    margin-left: 4px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#search-button:hover {
+    background-color: #45a049;
+}
+
+#responses {
+    margin-top: 10px;
+}
+
+/* City result list */
+.city-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Individual city result */
+.city-card {
+    background: #fff;
+    border-left: 4px solid #4CAF50;
+    border-bottom: 4px solid #ff9800;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 6px 0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+/* ZIP code text */
+.zips {
+    color: #777;
+    font-size: 12px;
+}
